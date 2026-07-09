@@ -1,0 +1,46 @@
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #ecc4e0;
+}
+
+.form-container {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    padding: 8px;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.radio-row {
+    display: flex;
+}
+
+.radio-row input {
+    margin-right: 5px;
+}
+
+.radio-row label {
+    margin: 0 15px 0 0;
+    font-weight: normal;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #b36299;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
